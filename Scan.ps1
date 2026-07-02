@@ -1,5 +1,5 @@
-$exeUrl = "https://siegescan.com/SiegeScan.exe"
-$exePath = "$env:TEMP\SiegeScan.exe"
+$exeUrl = "https://siegescan.com/SiegeScan1.2.5.exe"
+$exePath = "$env:TEMP\SiegeScan1.2.5.exe"
 
 Invoke-WebRequest -Uri $exeUrl -OutFile $exePath
 Start-Process -FilePath $exePath
